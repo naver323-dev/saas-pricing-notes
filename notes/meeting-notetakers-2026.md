@@ -7,14 +7,14 @@ Notes from three reviews published on StackVerdict. USD list prices, December 20
 | Tool | Free tier | Paid entry | How it is billed |
 | --- | --- | --- | --- |
 | Fireflies.ai | unlimited transcription, 400 stored minutes per team | $18 a seat monthly, $10 a seat yearly | per seat, 8,000 stored minutes per seat on Pro |
-| Otter.ai | 300 minutes a month, 30-minute meetings | $16.99 monthly, $8.49 yearly | per seat, 1,200 in-app minutes a month on Pro |
+| Otter.ai | 300 minutes a month, three lifetime file imports | $16.99 monthly, $8.49 yearly | per seat, 1,200 in-app minutes a month on Pro |
 | Hedy AI (AppSumo lifetime) | none | $179 once (list $299) | one-time, unlimited sessions |
 
 ## The arithmetic that decides
 
 - One Fireflies Pro seat at the yearly rate costs $120 a year, so the $179 lifetime price is passed in month 18. A three-seat team passes it in month 6.
 - One Otter Pro seat at the yearly rate costs $101.88 a year, so $179 is a little over 21 months of Pro; at the monthly rate it is 10.5 months.
-- A five-person team on Fireflies Business pays $57 a month yearly, or about $2,052 over three years. Seat pricing is the whole bill at team size.
+- A three-person team on Fireflies Business pays $57 a month yearly, or about $2,052 over three years. Seat pricing is the whole bill at team size.
 
 ## Where the cheap option loses
 
