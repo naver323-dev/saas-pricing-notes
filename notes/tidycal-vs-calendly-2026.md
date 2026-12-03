@@ -1,6 +1,6 @@
 # TidyCal vs Calendly in 2026: a $29 lifetime plan against $10 a seat
 
-Notes from a pricing comparison published on StackVerdict. All figures are USD list prices read from the vendors' own pricing pages in December 2026; tax is excluded.
+Notes from a pricing comparison published on CostVerdict. All figures are USD list prices read from the vendors' own pricing pages in December 2026; tax is excluded.
 
 ## The two numbers that decide it
 
@@ -24,6 +24,6 @@ The 1% platform fee is the one recurring cost a lifetime buyer keeps: on $5,000 
 ## Full comparison
 
 Pricing tables, the three-year cost table, the plan-by-plan feature split and the verdict:
-https://stackverdict-8jj.pages.dev/blog/tidycal-vs-calendly/
+https://costverdict.pages.dev/blog/tidycal-vs-calendly/
 
-Published by StackVerdict, an independent AI and SaaS review publication. That page carries affiliate links (including an AppSumo link for the TidyCal lifetime deal); commissions do not change a rating.
+Published by CostVerdict, an independent AI and SaaS review publication. That page carries affiliate links (including an AppSumo link for the TidyCal lifetime deal); commissions do not change a rating.

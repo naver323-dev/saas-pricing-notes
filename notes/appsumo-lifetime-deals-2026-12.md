@@ -34,5 +34,5 @@ figure, not a price anyone was charged.
 - [Meeting notetakers: per seat or once?](meeting-notetakers-2026.md)
 - [TidyCal vs Calendly](tidycal-vs-calendly-2026.md)
 
-Compiled by [StackVerdict](https://stackverdict-8jj.pages.dev/). The site's pages carry
+Compiled by [CostVerdict](https://costverdict.pages.dev/). The site's pages carry
 affiliate links and disclose them; these notes contain plain product links and earn nothing.

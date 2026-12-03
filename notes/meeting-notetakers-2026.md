@@ -1,6 +1,6 @@
 # Per seat or once? Meeting notetakers in 2026
 
-Notes from three reviews published on StackVerdict. USD list prices, December 2026, excluding tax.
+Notes from three reviews published on CostVerdict. USD list prices, December 2026, excluding tax.
 
 ## What each one charges
 
@@ -22,7 +22,7 @@ Both Fireflies and Otter are built so a transcript becomes a shared archive: spe
 
 ## Full reviews
 
-- Fireflies.ai: https://stackverdict-8jj.pages.dev/blog/fireflies-ai-review/
-- Otter.ai: https://stackverdict-8jj.pages.dev/blog/otter-ai-review/
+- Fireflies.ai: https://costverdict.pages.dev/blog/fireflies-ai-review/
+- Otter.ai: https://costverdict.pages.dev/blog/otter-ai-review/
 
-Published by StackVerdict, an independent AI and SaaS review publication. The linked pages carry affiliate links and say so; commissions do not change a rating.
+Published by CostVerdict, an independent AI and SaaS review publication. The linked pages carry affiliate links and say so; commissions do not change a rating.

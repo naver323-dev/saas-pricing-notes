@@ -1,6 +1,6 @@
 # Tally vs Typeform in 2026: what 1,000 responses a month actually cost
 
-Notes from a pricing comparison published on StackVerdict. USD list prices from both vendors' pricing pages, December 2026, excluding tax.
+Notes from a pricing comparison published on CostVerdict. USD list prices from both vendors' pricing pages, December 2026, excluding tax.
 
 ## The plans a small team compares
 
@@ -28,6 +28,6 @@ Typeform is better for a long survey answered on a phone: one question at a time
 ## Full comparison
 
 Response-cost table, three-year totals, phone-survey test and the verdict:
-https://stackverdict-8jj.pages.dev/blog/tally-vs-typeform/
+https://costverdict.pages.dev/blog/tally-vs-typeform/
 
-Published by StackVerdict. The linked page carries affiliate links; commissions do not change a rating.
+Published by CostVerdict. The linked page carries affiliate links; commissions do not change a rating.

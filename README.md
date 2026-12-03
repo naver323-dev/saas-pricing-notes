@@ -19,9 +19,9 @@ out of date until it is re-read — treat the vendor page as the authority.
 
 ## Where these come from
 
-The notes summarise comparisons published on [StackVerdict](https://stackverdict-8jj.pages.dev/),
+The notes summarise comparisons published on [CostVerdict](https://costverdict.pages.dev/),
 an independent AI and SaaS review publication. The long versions carry the plan tables,
 the hidden limits and the verdict, and those pages contain affiliate links, disclosed on
-each article and on the site's [affiliate disclosure](https://stackverdict-8jj.pages.dev/affiliate-disclosure/).
+each article and on the site's [affiliate disclosure](https://costverdict.pages.dev/affiliate-disclosure/).
 A commission never changes a rating. Nothing in this repository is paid placement, and no
 vendor reviewed a note before publication.
